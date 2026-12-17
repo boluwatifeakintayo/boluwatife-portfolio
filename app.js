@@ -2,6 +2,109 @@
    Portfolio interactions — nav, scroll progress, fade-ins, AI chat
    ============================================================ */
 
+/* ============ INTRO SPLASH ============ */
+const intro = document.getElementById("intro");
+const QUOTES = [
+  ['"Data is the new oil — but only insight refines it."', "— a principle I build by"],
+  ['"Every dataset is a story waiting to be told."', "— how I see my work"],
+  ['"A strong story beats a fancy model."', "— my capstone's lesson"],
+];
+const [quote, author] = QUOTES[Math.floor(Math.random() * QUOTES.length)];
+document.getElementById("introQuote").textContent = quote;
+document.querySelector(".intro__author").textContent = author;
+
+const INTRO_MS = 3400;
+function finishIntro() {
+  if (!intro || intro.classList.contains("intro--done")) return;
+  intro.classList.add("intro--done");
+  document.body.classList.add("intro-finished");
+  setTimeout(() => intro.remove(), 900);
+}
+// Skip the intro for repeat visitors within the same session
+if (sessionStorage.getItem("introSeen")) {
+  intro.remove();
+  document.body.classList.add("intro-finished");
+} else {
+  sessionStorage.setItem("introSeen", "1");
+  setTimeout(finishIntro, INTRO_MS);
+  intro.addEventListener("click", finishIntro); // click to skip
+}
+
+/* ============ FEATURED INSIGHT ROTATOR ============ */
+const INSIGHTS = [
+  {
+    project: "Bank Deposit Prediction",
+    html: 'Clustering revealed what the classifier missed: young customers with prior contact convert at <strong>74.7%</strong> — the bank was over-investing in its largest, weakest segment.',
+  },
+  {
+    project: "ARIMA Food Price Forecasting",
+    html: 'Anomaly detection on WFP price data flags <strong>abnormal price movements</strong> early — turning raw history into a planning tool for households.',
+  },
+  {
+    project: "Better Cargo & Logistics",
+    html: 'Shipping a product end to end taught me what models can\'t: <strong>auth, payments, and operations</strong> are where data products live or die.',
+  },
+  {
+    project: "Expert System",
+    html: 'Every eligibility verdict is traceable to the rule that produced it — <strong>explainable AI by design</strong>, not afterthought.',
+  },
+];
+
+const featuredEl = document.getElementById("featured");
+const featuredText = document.getElementById("featuredText");
+const featuredProject = document.getElementById("featuredProject");
+const featuredDots = document.getElementById("featuredDots");
+let insightIdx = 0;
+let insightTimer;
+
+INSIGHTS.forEach((_, i) => {
+  const dot = document.createElement("button");
+  dot.setAttribute("aria-label", `Insight ${i + 1}`);
+  dot.addEventListener("click", () => { showInsight(i); restartInsightTimer(); });
+  featuredDots.appendChild(dot);
+});
+
+function showInsight(i) {
+  insightIdx = i;
+  const item = INSIGHTS[i];
+  featuredText.classList.add("featured--swap");
+  setTimeout(() => {
+    featuredText.innerHTML = item.html;
+    featuredProject.textContent = item.project;
+    featuredText.classList.remove("featured--swap");
+  }, 400);
+  featuredDots.querySelectorAll("button").forEach((d, j) =>
+    d.classList.toggle("active", j === i));
+}
+
+function restartInsightTimer() {
+  clearInterval(insightTimer);
+  insightTimer = setInterval(
+    () => showInsight((insightIdx + 1) % INSIGHTS.length),
+    6000
+  );
+}
+
+if (featuredEl) {
+  showInsight(0);
+  restartInsightTimer();
+  // Pause rotation while hovering so readers can finish
+  featuredEl.addEventListener("mouseenter", () => clearInterval(insightTimer));
+  featuredEl.addEventListener("mouseleave", restartInsightTimer);
+}
+
+/* ============ THEME (light / dark) ============ */
+const root = document.documentElement;
+const saved = localStorage.getItem("theme");
+const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+root.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+
+document.getElementById("themeToggle").addEventListener("click", () => {
+  const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  root.setAttribute("data-theme", next);
+  localStorage.setItem("theme", next);
+});
+
 /* ============ STICKY NAV ============ */
 const nav = document.getElementById("nav");
 window.addEventListener("scroll", () => {
