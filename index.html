@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boluwatife Akintayo — Data Scientist & ML Practitioner</title>
+  <meta name="description" content="Boluwatife Akintayo Ayomide — Data Scientist and Machine Learning Practitioner in Lagos, Nigeria. Predictive modeling, forecasting, and AI products with measurable impact." />
+  <meta property="og:title" content="Boluwatife Akintayo — Data Scientist & ML Practitioner" />
+  <meta property="og:description" content="Turning data into decisions. ML, forecasting, and AI products." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===== STICKY NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__logo">boluwatife<span>.ai</span></a>
+      <nav class="nav__links" id="navLinks" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <a href="Boluwatife_Akintayo_CV.pdf" class="btn btn--accent btn--sm" download>Download CV</a>
+        <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== 1. HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero__grid" aria-hidden="true"></div>
+    <div class="container hero__inner">
+      <p class="hero__eyebrow fade-in">Data Scientist · Machine Learning Practitioner</p>
+      <h1 class="hero__name fade-in">Boluwatife<br />Akintayo Ayomide</h1>
+      <p class="hero__value fade-in">
+        I turn messy data into decisions — and I use AI to ship the products around
+        them. Data scientist by training, software builder by tooling: I bridge the
+        two and ship end to end. From Lagos, for the world.
+      </p>
+      <div class="hero__cta fade-in">
+        <a href="#projects" class="btn btn--accent">View Projects</a>
+        <a href="Boluwatife_Akintayo_CV.pdf" class="btn btn--ghost" download>Download CV</a>
+      </div>
+      <div class="hero__meta fade-in">
+        <span>📍 Lagos, Nigeria</span>
+        <span>☁️ AWS Certified</span>
+        <span>🎯 F1 85.4% capstone</span>
+      </div>
+    </div>
+    <!-- abstract data visual: sparkline -->
+    <svg class="hero__spark" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true">
+      <polyline points="0,100 60,88 120,92 180,70 240,74 300,52 360,58 420,34 480,40 540,18 600,24"
+        fill="none" stroke="currentColor" stroke-width="2" />
+      <polygon points="0,100 60,88 120,92 180,70 240,74 300,52 360,58 420,34 480,40 540,18 600,24 600,120 0,120"
+        fill="currentColor" opacity="0.06" stroke="none" />
+    </svg>
+  </section>
+
+  <!-- ===== 2. ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="section__label fade-in">01 · About</p>
+      <h2 class="section__title fade-in">From classroom to code</h2>
+      <div class="about__grid">
+        <div class="about__story fade-in">
+          <p>
+            I spent years as a Mathematics teacher, breaking down complex ideas until
+            they clicked. I brought that same clarity into data science — completing a
+            Data Science Professional Certificate at TS Academy while earning my HND in
+            Software Development at Yaba College of Technology.
+          </p>
+          <p>
+            My work spans predictive modeling (XGBoost, F1 85.4%), time-series
+            forecasting, and rule-based AI systems — and I use AI tools to bridge data
+            and software, shipping full products like Better Cargo end to end. I'm AWS
+            Certified, General Secretary of the YabaTech NACOS chapter, and being
+            inducted into the Computer Professionals Registration Council of Nigeria
+            (CPN).
+          </p>
+          <p class="about__strengths">
+            <strong>Strengths:</strong> data storytelling · predictive modeling ·
+            visualization · explaining models to non-technical stakeholders
+          </p>
+        </div>
+        <div class="about__tools fade-in">
+          <h3>Tools &amp; Technologies</h3>
+          <div class="tools">
+            <span class="tool">🐍 Python</span>
+            <span class="tool">🗄️ SQL</span>
+            <span class="tool">📊 Power BI</span>
+            <span class="tool">📗 Excel</span>
+            <span class="tool">🤖 Scikit-learn</span>
+            <span class="tool">⚡ XGBoost</span>
+            <span class="tool">☁️ AWS</span>
+            <span class="tool">📓 Jupyter</span>
+            <span class="tool">🔀 Git</span>
+            <span class="tool">🎈 Streamlit</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. PROJECTS — CASE STUDIES ===== -->
+  <section class="section section--alt" id="projects">
+    <div class="container">
+      <p class="section__label fade-in">02 · Projects</p>
+      <h2 class="section__title fade-in">Case studies</h2>
+
+      <!-- Featured insight -->
+      <div class="featured fade-in">
+        <span class="featured__tag">Featured Insight</span>
+        <p>
+          "Feature engineering on student records lifted the XGBoost model's F1 from
+          a baseline of 0.71 to <strong>85.4%</strong> — proving that the quality of
+          features beats the size of the model."
+        </p>
+      </div>
+
+      <div class="projects__grid">
+        <!-- Project 1: TS Academy capstone -->
+        <article class="project fade-in">
+          <div class="project__head">
+            <h3>Student Performance Prediction</h3>
+            <span class="project__badge">TS Academy Capstone</span>
+          </div>
+          <div class="project__flow">
+            <p><strong>Problem</strong> — Schools struggle to identify at-risk students early enough to intervene.</p>
+            <p><strong>Approach</strong> — End-to-end ML pipeline: feature engineering, cross-validation, and hyperparameter tuning on an XGBoost classifier.</p>
+            <p><strong>Insight</strong> — Engineered features lifted the model's F1 to <strong>85.4%</strong> — feature quality beat model size.</p>
+          </div>
+          <div class="project__tools"><span>Python</span><span>XGBoost</span><span>Scikit-learn</span><span>Pandas</span></div>
+          <div class="project__actions">
+            <a class="btn btn--ghost btn--sm" href="https://github.com/boluwatifeakintayo/bank-deposit-prediction" target="_blank" rel="noopener">Read Full Case Study →</a>
+          </div>
+        </article>
+
+        <!-- Project 2: Better Cargo -->
+        <article class="project fade-in">
+          <div class="project__head">
+            <h3>Better Cargo &amp; Logistics</h3>
+            <span class="project__badge">Full-Stack Product</span>
+          </div>
+          <div class="project__flow">
+            <p><strong>Problem</strong> — Local logistics firms run on paper and phone calls; customers can't track or book with confidence.</p>
+            <p><strong>Approach</strong> — Built a full platform: React + Vite frontend, FastAPI backend, PostgreSQL database, and an admin dashboard.</p>
+            <p><strong>Insight</strong> — Shipping a real product end-to-end taught me what data products need beyond the model: auth, payments, and operations.</p>
+          </div>
+          <div class="project__tools"><span>React</span><span>FastAPI</span><span>PostgreSQL</span><span>Vite</span></div>
+          <div class="project__actions">
+            <a class="btn btn--ghost btn--sm" href="https://github.com/boluwatifeakintayo/better-cargo" target="_blank" rel="noopener">Read Full Case Study →</a>
+          </div>
+        </article>
+
+        <!-- Project 3: ARIMA food price forecasting -->
+        <article class="project fade-in">
+          <div class="project__head">
+            <h3>ARIMA Food Price Forecasting</h3>
+            <span class="project__badge">HND Final Project</span>
+          </div>
+          <div class="project__flow">
+            <p><strong>Problem</strong> — Nigerian staple food prices swing with seasons and supply shocks; planners can't anticipate them.</p>
+            <p><strong>Approach</strong> — End-to-end ARIMA system on WFP Nigeria price data: stationarity testing, modelling, evaluation, and abnormal price-movement detection.</p>
+            <p><strong>Insight</strong> — Delivered as an interactive Streamlit dashboard — forecasts plus anomaly alerts turn raw history into planning decisions.</p>
+          </div>
+          <div class="project__tools"><span>Python</span><span>ARIMA</span><span>Time Series</span><span>Streamlit</span></div>
+          <div class="project__actions">
+            <a class="btn btn--ghost btn--sm" href="https://github.com/boluwatifeakintayo/arima-food-price-forecasting" target="_blank" rel="noopener">Read Full Case Study →</a>
+          </div>
+        </article>
+
+        <!-- Project 4: Expert system -->
+        <article class="project fade-in">
+          <div class="project__head">
+            <h3>Student Loan Eligibility Expert System</h3>
+            <span class="project__badge">AI Systems</span>
+          </div>
+          <div class="project__flow">
+            <p><strong>Problem</strong> — Students don't know if they qualify for financial aid, and manual screening is slow and opaque.</p>
+            <p><strong>Approach</strong> — Rule-based expert system with goal-driven backward chaining, an explanation facility, and an automated test suite — wrapped in React + FastAPI.</p>
+            <p><strong>Insight</strong> — Every verdict is traceable to the rule that produced it — explainable AI by design, not afterthought.</p>
+          </div>
+          <div class="project__tools"><span>Python</span><span>FastAPI</span><span>React</span><span>Expert Systems</span></div>
+          <div class="project__actions">
+            <a class="btn btn--ghost btn--sm" href="https://github.com/boluwatifeakintayo/yabatech-case9-expert-system" target="_blank" rel="noopener">Read Full Case Study →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4. EXPERIENCE / SKILLS ===== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <p class="section__label fade-in">03 · Experience</p>
+      <h2 class="section__title fade-in">Impact &amp; journey</h2>
+      <div class="exp__grid">
+        <div class="exp__card fade-in">
+          <span class="exp__metric">85.4%</span>
+          <h4>F1 — Capstone ML Model</h4>
+          <p>XGBoost student-performance classifier, tuned to production-grade evaluation.</p>
+        </div>
+        <div class="exp__card fade-in">
+          <span class="exp__metric">AWS</span>
+          <h4>Certified Cloud Practitioner</h4>
+          <p>Plus AWS Academy Graduate (Cloud Foundations) and TS Academy Data Science Certificate.</p>
+        </div>
+        <div class="exp__card fade-in">
+          <span class="exp__metric">FlyRank</span>
+          <h4>Data Science Intern</h4>
+          <p>Cleaned real datasets, built models, learned how data products ship.</p>
+        </div>
+        <div class="exp__card fade-in">
+          <span class="exp__metric">NACOS</span>
+          <h4>General Secretary, YabaTech</h4>
+          <p>Leading the computing students' association; pending CPN Nigeria induction.</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="timeline__item fade-in">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__date">2026</span>
+            <h4>CPN Nigeria induction · AWS Certified · HND in progress</h4>
+            <p>Yaba College of Technology — capstone F1 85.4%.</p>
+          </div>
+        </div>
+        <div class="timeline__item fade-in">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__date">2020 – 2022</span>
+            <h4>ND Computer Science — Lagos State Polytechnic (Distinction)</h4>
+          </div>
+        </div>
+        <div class="timeline__item fade-in">
+          <div class="timeline__dot"></div>
+          <div class="timeline__card">
+            <span class="timeline__date">Before the pivot</span>
+            <h4>Mathematics Teacher</h4>
+            <p>Years in the classroom — where I learned to explain anything to anyone.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5. CV ===== -->
+  <section class="section section--cv" id="cv">
+    <div class="container cv__inner fade-in">
+      <div>
+        <p class="section__label">04 · CV</p>
+        <h2 class="section__title">The full picture</h2>
+        <p class="cv__text">
+          Education, certifications, projects, and skills — one page, ready for
+          your hiring team.
+        </p>
+      </div>
+      <a href="Boluwatife_Akintayo_CV.pdf" class="btn btn--accent" download>Download CV ↓</a>
+    </div>
+  </section>
+
+  <!-- ===== 6. CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <p class="section__label fade-in">05 · Contact</p>
+      <h2 class="section__title fade-in">Let's build something</h2>
+      <p class="contact__lead fade-in">
+        Open to junior data scientist / ML roles, internships, and interesting data
+        problems.
+      </p>
+      <div class="contact__links fade-in">
+        <a href="mailto:boluwatifescript@gmail.com" class="contact__row">✉️ boluwatifescript@gmail.com</a>
+        <a href="https://linkedin.com/in/iamboluwatifesoap" target="_blank" rel="noopener" class="contact__row">💼 LinkedIn</a>
+        <a href="https://github.com/boluwatifeakintayo" target="_blank" rel="noopener" class="contact__row">🐙 GitHub</a>
+        <a href="https://medium.com/@boluwatifescript" target="_blank" rel="noopener" class="contact__row">✍️ Medium</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Boluwatife Akintayo Ayomide · Lagos, Nigeria</p>
+  </footer>
+
+  <!-- ===== AI CHAT ===== -->
+  <button class="chat-fab" id="chatFab" aria-label="Open AI assistant">✦</button>
+  <div class="chat" id="chatPanel" aria-hidden="true">
+    <div class="chat__head">
+      <div>
+        <h3>Ask my AI twin</h3>
+        <p>Trained on my CV, projects &amp; journey</p>
+      </div>
+      <button id="chatClose" aria-label="Close">✕</button>
+    </div>
+    <div class="chat__body" id="chatBody">
+      <div class="chat__msg chat__msg--ai">
+        Hi! I'm Boluwatife's AI twin. Ask me about his skills, projects, experience — anything. ✦
+      </div>
+    </div>
+    <div class="chat__suggest" id="chatSuggest">
+      <button>What projects has he built?</button>
+      <button>Why data science after teaching?</button>
+      <button>Is he open to work?</button>
+    </div>
+    <form class="chat__input" id="chatForm">
+      <input type="text" id="chatText" placeholder="Ask anything…" autocomplete="off" required />
+      <button type="submit" aria-label="Send">➤</button>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

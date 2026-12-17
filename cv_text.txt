@@ -1,0 +1,57 @@
+
+
+BOLUWATIFE AKINTAYO AYOMIDE
+JUNIOR DATA SCIENTIST | MACHINE LEARNING PRACTITIONER
+Lagos, Nigeria | +234 913 019 3940 | boluwatifescript@gmail.comGitHub: github.com/boluwatifeakintayo | LinkedIn: linkedin.com/in/iamboluwatifesoap
+PROFESSIONAL SUMMARY
+Early-career Data Science and Machine Learning practitioner with a Computer Science background and hands-on project experience in classification, customer segmentation, time-series forecasting and rule-based decision systems. Skilled in Python, SQL, Pandas, NumPy and Scikit-learn, with practical exposure to XGBoost, model evaluation, data preprocessing and API-based application development. Completed professional Data Science training at TS Academy and an applied, project-based Machine Learning programme with FlyRank AI. Seeking a junior or internship opportunity to contribute to data-driven problem solving while continuing to grow in applied machine learning.
+TECHNICAL SKILLS
+Programming &amp; Data: Python, SQL, PHP
+Data Analysis: Pandas, NumPy, Excel, Power BI, data cleaning, exploratory data analysis
+Machine Learning: Scikit-learn, XGBoost, Logistic Regression, Random Forest, K-Means, Decision Trees, model evaluation, feature engineering, SMOTE, threshold tuning
+Development &amp; Tools: FastAPI, React, SQLite, Git, GitHub, Jupyter Notebook, AWS fundamentals, phpMyAdmin, WAMP
+PROFESSIONAL SKILLS
+Analytical Thinking · Problem-Solving · Communication · Teamwork &amp; Collaboration · Leadership · Organization · Adaptability · Continuous Learning
+
+TECHNICAL PROJECTS
+Bank Term Deposit Subscription Prediction &amp; Customer Segmentation | Team Capstone, 2026
+Python, Pandas, SQLite, Scikit-learn, XGBoost, imbalanced-learn, K-Means
+• Contributed to a team capstone analysing bank marketing data to predict customer term-deposit subscriptions and identify actionable customer segments.
+• Worked with a modelling workflow covering data preparation, feature engineering, model training and evaluation; compared Logistic Regression, Random Forest and XGBoost.
+• The evaluated XGBoost model achieved an F1-score of 85.4% and ROC-AUC of 92.6%, outperforming the majority-class F1 baseline of 52.6%.
+• Applied K-Means clustering to develop five customer segments; evaluated Random Forest class-imbalance strategies, with threshold tuning increasing recall from 87.2% to 94.5%.
+Nigerian Food Price Forecasting Application
+Python, ARIMA, FastAPI, React
+• Developed a food-price forecasting project focused on monthly Nigerian commodity prices for Rice, Beans, Yam and Gari.
+• Integrated the existing ARIMA forecasting workflow with a FastAPI backend and React interface to present commodity-level forecasts.
+• Structured the forecast output to provide 12 consecutive monthly predictions beginning after the latest valid historical observation.
+Student Loan &amp; Financial Aid Eligibility Expert System
+Python, FastAPI, React, Backward Chaining
+• Built a rule-based expert system to assess student loan and financial-aid eligibility using user-provided information and defined decision rules.
+• Used backward-chaining reasoning in the Python backend and connected the assessment workflow to a React user interface through FastAPI.
+EXPERIENCE
+Machine Learning Intern (Project-Based) | FlyRank AI — Remote / Project-Based | Jul 2026 –O
+• Participated in an eight-week applied machine learning programme focused on search ranking, content performance and discoverability using an anonymized content-performance dataset.
+• Completed practical work involving problem framing, exploratory analysis, data preparation, data-contract and feature-leakage considerations, baseline modelling and model validation.
+• Completed a final project and maintained assignment notebooks and project deliverables in a public GitHub repository.
+Student Intern (SIWES) | West Technologies Ltd — Nigeria | Jan 2022 – Apr 2022
+• Completed an industrial training placement after the National Diploma, gaining practical exposure to programming and web-development workflows.
+• Worked with Python and PHP; gained experience with front-end development, WAMP, phpMyAdmin, Git and GitHub.
+Teacher — Mathematics &amp; Information Technology | Fashek Private School — Nigeria | 2017 – 2019
+• Taught Mathematics and Information Technology to secondary school students.
+Head Teacher, Secondary School | DELOL Private School — Nigeria | 2023 – 2024
+• Led secondary-school academic activities while also teaching Mathematics and Information Technology.
+LEADERSHIP &amp; COMMUNITY
+General Secretary | National Association of Computer Science Students (NACOS), Yaba College of Technology | Feb 2026 – Present
+• Lead the association’s administrative operations, communications, membership records and student programme coordination.
+Campus Ambassador | Cowrywise | Mar 2026 – Present
+• Support campus engagement and awareness of Cowrywise’s financial services through student-facing ambassador activities.
+EDUCATION
+Higher National Diploma (HND), Computer Science | Yaba College of Technology — Lagos, Nigeria | Feb 2025 –Dec 2026
+National Diploma (ND), Computer Science — Distinction | Lagos State Polytechnic — Nigeria | 2020 – 2022
+CERTIFICATIONS
+• Data Science Professional Certificate — TS Academy | Jan 2026 – May 2026
+• AWS Certified Cloud Practitioner — Amazon Web Services | 2026 (valid through 2029)
+• AWS Academy Graduate, Cloud Foundations — Amazon Web Services | 2026
+• Data Analytics Essentials — Cisco | 2025
+• Programming for Everybody (Getting Started with Python) — University of Michigan / Coursera | 2023
