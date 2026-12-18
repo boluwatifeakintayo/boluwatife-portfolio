@@ -291,6 +291,8 @@ body.intro-finished .hero__name .line__inner { animation-play-state: running; }
 }
 .featured p { font-size: 1.02rem; transition: opacity .4s ease, transform .4s ease; }
 .featured p.featured--swap { opacity: 0; transform: translateY(8px); }
+.featured__tag { transition: opacity .4s ease .1s, transform .4s ease .1s; }
+.featured__tag.featured--swap { opacity: 0; transform: translateY(6px); }
 .featured strong { color: var(--accent); }
 .featured__dots { display: flex; gap: 8px; margin-top: 14px; }
 .featured__dots button {

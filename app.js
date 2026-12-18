@@ -48,6 +48,14 @@ const INSIGHTS = [
     project: "Expert System",
     html: 'Every eligibility verdict is traceable to the rule that produced it — <strong>explainable AI by design</strong>, not afterthought.',
   },
+  {
+    project: "Mayor's Realty",
+    html: 'A real client, a real deadline: translating business requirements into a multi-page site with an <strong>admin dashboard</strong> a non-technical owner can run.',
+  },
+  {
+    project: "FlyRank Internship",
+    html: 'Production taught me the gap between a good model and a useful one: <strong>reliability beats accuracy</strong> when real users depend on it.',
+  },
 ];
 
 const featuredEl = document.getElementById("featured");
@@ -67,12 +75,17 @@ INSIGHTS.forEach((_, i) => {
 function showInsight(i) {
   insightIdx = i;
   const item = INSIGHTS[i];
+  // Staggered transition: text fades out first, label follows a beat later
   featuredText.classList.add("featured--swap");
+  featuredProject.parentElement.classList.add("featured--swap");
   setTimeout(() => {
     featuredText.innerHTML = item.html;
-    featuredProject.textContent = item.project;
     featuredText.classList.remove("featured--swap");
   }, 400);
+  setTimeout(() => {
+    featuredProject.textContent = item.project;
+    featuredProject.parentElement.classList.remove("featured--swap");
+  }, 650);
   featuredDots.querySelectorAll("button").forEach((d, j) =>
     d.classList.toggle("active", j === i));
 }
@@ -171,7 +184,7 @@ const KB = [
   {
     keys: ["project", "built", "work", "portfolio", "case", "cargo"],
     answer:
-      "Boluwatife has built: (1) Student Performance Prediction — his TS Academy capstone, XGBoost classifier with F1 85.4%; (2) Better Cargo & Logistics — a full-stack platform with React, FastAPI and PostgreSQL; (3) ARIMA Food Price Forecasting — his HND final project, an end-to-end forecasting system with a Streamlit dashboard; (4) a Student Loan Eligibility Expert System with backward chaining and an explanation facility. Repos: github.com/boluwatifeakintayo.",
+      "Boluwatife has built: (1) Bank Deposit Prediction — his TS Academy capstone, clustering + XGBoost classifier with F1 85.4%; (2) Better Cargo & Logistics — a full-stack platform with React, FastAPI and PostgreSQL; (3) ARIMA Food Price Forecasting — his HND final project, an end-to-end forecasting system with a React + FastAPI web app; (4) a Student Loan Eligibility Expert System with backward chaining and an explanation facility; (5) Mayor's Realty Global Limited — a multi-page client website with an admin dashboard. Repos: github.com/boluwatifeakintayo.",
   },
   {
     keys: ["teach", "teacher", "why", "pivot", "transition"],
@@ -181,7 +194,7 @@ const KB = [
   {
     keys: ["skill", "tool", "stack", "python", "know"],
     answer:
-      "His toolkit: Python, SQL, Pandas, NumPy, Scikit-learn, XGBoost, time-series forecasting, Matplotlib/Seaborn, AWS, Git, Power BI, Streamlit — plus LLM applications, prompt engineering and RAG.",
+      "His toolkit: Python, SQL, Pandas, NumPy, Scikit-learn, XGBoost, time-series forecasting, Matplotlib/Seaborn, AWS, Git, Power BI, React, FastAPI, PostgreSQL — plus LLM applications, prompt engineering and RAG.",
   },
   {
     keys: ["open", "hire", "available", "role", "job"],
