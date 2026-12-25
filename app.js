@@ -259,3 +259,4 @@ chatForm.addEventListener("submit", (e) => {
 document.getElementById("chatSuggest").addEventListener("click", (e) => {
   if (e.target.tagName === "BUTTON") ask(e.target.textContent);
 });
+
